@@ -1,0 +1,45 @@
+# Coursework material - never commit
+*.ipynb
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
+brief*
+*brief*
+*slides*
+*lecture*
+*notes*
+*handout*
+*exam*
+*report*
+*draft*
+*template*
+drafts/
+notes/
+docs/
+submission/
+
+# Data (not public, see README)
+data/
+*.csv
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Julia
+Manifest.toml
+.ipynb_checkpoints/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Plots made when running the scripts
+output/
